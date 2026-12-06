@@ -2,6 +2,7 @@
 	"name": "tf-react-lahiru",
 	"version": "5.0.2",
 	"license": "MIT",
+	"packageManager": "yarn@1.22.22",
 	"dependencies": {
 		"axios": "^0.27.2",
 		"axios-mock-adapter": "^1.21.1",
