@@ -1,5 +1,4 @@
 import { experiences } from "@/utils/data/experience";
-import Image from "next/image";
 import { BsPersonWorkspace } from "react-icons/bs";
 import experience from '../../../assets/lottie/code.json';
 import AnimationLottie from "../../helper/animation-lottie";
@@ -7,23 +6,15 @@ import GlowCard from "../../helper/glow-card";
 
 function Experience() {
   return (
-    <div id="experience" className="relative z-50 border-t my-12 lg:my-24 border-[#25213b]">
-      <Image
-        src="/section.svg"
-        alt=""
-        width={1572}
-        height={795}
-        className="absolute top-0 -z-10"
-        priority
-      />
+    <div id="experience" className="relative z-50 border-t my-12 lg:my-24 border-[#34343b]">
 
       <div className="flex justify-center my-5 lg:py-8">
         <div className="flex  items-center">
-          <span className="w-24 h-[2px] bg-[#1a1443]"></span>
-          <span className="bg-[#1a1443] w-fit text-white p-2 px-5 text-xl rounded-md">
+          <span className="w-24 h-[2px] bg-[#232328]"></span>
+          <span className="bg-[#232328] w-fit text-white p-2 px-5 text-xl rounded-md">
             Experience
           </span>
-          <span className="w-24 h-[2px] bg-[#1a1443]"></span>
+          <span className="w-24 h-[2px] bg-[#232328]"></span>
         </div>
       </div>
 
@@ -41,20 +32,13 @@ function Experience() {
                 experiences.map(experience => (
                   <GlowCard key={experience.id} identifier={`experience-${experience.id}`}>
                     <div className="p-3 relative">
-                      <Image
-                        src="/blur-23.svg"
-                        alt=""
-                        width={1080}
-                        height={200}
-                        className="absolute bottom-0 opacity-80"
-                      />
                       <div className="flex justify-center">
-                        <p className="text-xs sm:text-sm text-[#16f2b3]">
+                        <p className="text-xs sm:text-sm text-brand-light">
                           {experience.duration}
                         </p>
                       </div>
                       <div className="flex items-start gap-x-6 px-3 py-5">
-                        <div className="text-violet-500 transition-all duration-300 hover:scale-125 pt-1">
+                        <div className="text-brand-light transition-all duration-300 hover:scale-125 pt-1">
                           <BsPersonWorkspace size={36} />
                         </div>
                         <div className="relative">
@@ -63,7 +47,7 @@ function Experience() {
                           </p>
                           <p className="text-sm sm:text-base">
                             {experience.company}
-                            <span className="text-[#8b98a5]"> · {experience.location}</span>
+                            <span className="text-neutral-400"> · {experience.location}</span>
                           </p>
                           <ul className="mt-4 list-disc pl-4 space-y-2 text-sm text-gray-300">
                             {experience.highlights.map((point) => (
@@ -72,7 +56,7 @@ function Experience() {
                           </ul>
                           <div className="mt-4 flex flex-wrap gap-2">
                             {experience.tech.map((tech) => (
-                              <span key={tech} className="rounded-full border border-[#2a2e5a] bg-[#1a1443] px-3 py-1 text-xs text-[#16f2b3]">
+                              <span key={tech} className="rounded-full border border-[#34343b] bg-[#232328] px-3 py-1 text-xs text-neutral-300">
                                 {tech}
                               </span>
                             ))}

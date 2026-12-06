@@ -22,14 +22,14 @@ function Navbar() {
     <nav className="bg-transparent">
       <div className="flex items-center justify-between py-5">
         <div className="flex flex-shrink-0 items-center">
-          <Link href="/" className=" text-[#16f2b3] text-3xl font-bold">
+          <Link href="/" className=" text-brand-light text-3xl font-bold">
             {personalData.shortName}
           </Link>
         </div>
 
         <button
           type="button"
-          className="md:hidden rounded-md p-2 text-white transition-colors hover:text-pink-500"
+          className="md:hidden rounded-md p-2 text-white transition-colors hover:text-brand-light"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
           aria-controls="navbar-default"
@@ -42,7 +42,7 @@ function Navbar() {
           {links.map((link) => (
             <li key={link.href}>
               <Link className="block px-4 py-2 no-underline outline-none hover:no-underline" href={link.href}>
-                <div className="text-sm text-white transition-colors duration-300 hover:text-pink-600">{link.label}</div>
+                <div className="text-sm text-white transition-colors duration-300 hover:text-brand-light">{link.label}</div>
               </Link>
             </li>
           ))}
@@ -50,11 +50,11 @@ function Navbar() {
       </div>
 
       {open && (
-        <ul className="md:hidden mb-4 flex flex-col rounded-lg border border-[#1f223c] bg-[#11152c] py-2">
+        <ul className="md:hidden mb-4 flex flex-col rounded-lg border border-[#34343b] bg-[#202025] py-2">
           {links.map((link) => (
             <li key={link.href}>
               <Link
-                className="block px-5 py-3 text-sm text-white no-underline transition-colors hover:text-pink-500"
+                className="block px-5 py-3 text-sm text-white no-underline transition-colors hover:text-brand-light"
                 href={link.href}
                 onClick={() => setOpen(false)}
               >
