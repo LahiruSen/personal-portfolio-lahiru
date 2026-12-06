@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers config: serves the static React build (no server code).
+  "name": "personal-portfolio-lahiru",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./build",
+    // Send unknown paths like /about to index.html so React Router handles them.
+    "not_found_handling": "single-page-application"
+  }
+}
