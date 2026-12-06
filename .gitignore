@@ -27,3 +27,10 @@ csr.pem
 
 # local notes
 project-walkthrough.html
+
+# next.js build output (from the version-2027 branch)
+/.next/
+/out/
+
+# private source material (resume, project notes) used while building the site
+/reference/
