@@ -1,5 +1,3 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
 /node_modules
 /.pnp
@@ -8,29 +6,28 @@
 # testing
 /coverage
 
-# production
-/build
+# next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
 
 # misc
 .DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+*.pem
+.wrangler/
 
+# debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-/ssl
-csr.pem
+# local env files
+.env
+.env*.local
 
 # local notes
 project-walkthrough.html
-
-# next.js build output (from the version-2027 branch)
-/.next/
-/out/
 
 # private source material (resume, project notes) used while building the site
 /reference/
