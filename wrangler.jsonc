@@ -6,5 +6,8 @@
     "directory": "./out",
     // Serve out/404.html for unknown paths.
     "not_found_handling": "404-page"
-  }
+  },
+  // Needed by `wrangler preview`, which Cloudflare runs for non-main branches.
+  // Empty means previews use the same settings as above.
+  "previews": {}
 }
