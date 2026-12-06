@@ -23,8 +23,6 @@ const database = {
       medium: "https://medium.com/@lahiru.16",
     },
     brandImage: "/images/lahiru.jpg",
-    aboutImage: "/images/lahiru_standing.jpg",
-    aboutImageLg: "/images/lahiru_standing.jpg",
     cvfile: "/files/lahiru_cv.pdf",
   },
   services: [

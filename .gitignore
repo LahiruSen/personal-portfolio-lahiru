@@ -24,3 +24,6 @@ yarn-error.log*
 
 /ssl
 csr.pem
+
+# local notes
+project-walkthrough.html
