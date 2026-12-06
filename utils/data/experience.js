@@ -3,11 +3,11 @@ export const experiences = [
     id: 1,
     title: "Software Engineer",
     company: "LifeLenz (Positive Circularity Pty Ltd)",
-    location: "Adelaide, Australia",
+    location: "Australia",
     duration: "Dec 2024 - Present",
     highlights: [
       "Engineer compliance rules and business logic in Java and Drools for a workforce compliance platform used by major quick service restaurant brands across Australia, the US, the UK and other markets.",
-      "Work full-stack across the product suite: the Ruby on Rails API, React front-end applications and the C# Windows time clock application.",
+      "Work full-stack across the product suite: the Ruby on Rails API, React front-end applications and the C# Windows application.",
       "Drive AI-assisted development with Claude Code and Codex agents, cutting typical feature delivery time by over 50%, and built a library of 20 custom Claude Code skills for the team.",
     ],
     tech: ["Java", "Drools", "Ruby on Rails", "React", "GraphQL", "C#/.NET", "AWS", "Claude Code"],

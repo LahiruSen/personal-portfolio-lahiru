@@ -22,7 +22,7 @@ function AboutSection() {
           {personalData.highlights.map((item) => (
             <div
               key={item.label}
-              className="rounded-lg border border-[#1f223c] bg-[#11152c] p-5 lg:p-6 transition-all duration-500 hover:border-violet-500"
+              className="rounded-lg border border-[#1f223c] bg-[#11152c] p-5 lg:p-6 transition-all duration-500 hover:border-violet-500 odd:last:col-span-2"
             >
               <p className="text-3xl lg:text-4xl font-bold text-pink-500">{item.value}</p>
               <p className="mt-2 text-sm lg:text-base text-gray-300">{item.label}</p>
