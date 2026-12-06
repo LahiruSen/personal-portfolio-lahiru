@@ -153,7 +153,7 @@ const database = {
         graduation:
           "BSc. Engineering (Hons) in Computer Science and Engineering",
         university: "University of Moratuwa, Sri Lanka",
-        details: "Inclued in dean's list for semesters 4,5, and 8.",
+        details: "Included in the dean's list for semesters 4,5, and 8.",
       },
       {
         id: 2,
