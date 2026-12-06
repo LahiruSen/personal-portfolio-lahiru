@@ -2,7 +2,7 @@ import { blogsData } from "@/utils/data/blogs";
 import BlogCard from "../components/homepage/blog/blog-card";
 
 export const metadata = {
-  title: "Blog | Lahiru Senevirathne",
+  title: "Blog | Lahiru (Liam) Senevirathne",
 };
 
 function page() {

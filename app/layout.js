@@ -10,17 +10,17 @@ const inter = Inter({ subsets: ["latin"] });
 
 const siteUrl = "https://lahirusenevirathne.com";
 const description =
-  "Lahiru Senevirathne is a software engineer in Australia with 6 years of experience across Java and Spring Boot backends, data pipelines, React front ends and cloud deployments, with a strong focus on AI-assisted engineering.";
+  "Lahiru (Liam) Senevirathne is a software engineer in Australia with 6 years of experience across Java and Spring Boot backends, data pipelines, React front ends and cloud deployments, with a strong focus on AI-assisted engineering.";
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Lahiru Senevirathne | Software Engineer",
+  title: "Lahiru (Liam) Senevirathne | Software Engineer",
   description,
   openGraph: {
-    title: "Lahiru Senevirathne | Software Engineer",
+    title: "Lahiru (Liam) Senevirathne | Software Engineer",
     description,
     url: siteUrl,
-    siteName: "Lahiru Senevirathne",
+    siteName: "Lahiru (Liam) Senevirathne",
     type: "website",
   },
 };

@@ -1,5 +1,9 @@
+"use client";
+
 import { personalData } from "@/utils/data/personal-data";
 import Link from "next/link";
+import { useState } from "react";
+import { HiMenu, HiX } from "react-icons/hi";
 
 const links = [
   { href: "/#about", label: "ABOUT" },
@@ -12,6 +16,8 @@ const links = [
 ];
 
 function Navbar() {
+  const [open, setOpen] = useState(false);
+
   return (
     <nav className="bg-transparent">
       <div className="flex items-center justify-between py-5">
@@ -21,7 +27,18 @@ function Navbar() {
           </Link>
         </div>
 
-        <ul className="mt-4 flex h-screen max-h-0 w-full flex-col items-start text-sm opacity-0 md:mt-0 md:h-auto md:max-h-screen md:w-auto md:flex-row md:space-x-1 md:border-0 md:opacity-100" id="navbar-default">
+        <button
+          type="button"
+          className="md:hidden rounded-md p-2 text-white transition-colors hover:text-pink-500"
+          aria-label={open ? "Close menu" : "Open menu"}
+          aria-expanded={open}
+          aria-controls="navbar-default"
+          onClick={() => setOpen((v) => !v)}
+        >
+          {open ? <HiX size={28} /> : <HiMenu size={28} />}
+        </button>
+
+        <ul className="hidden md:flex md:flex-row md:space-x-1 text-sm" id="navbar-default">
           {links.map((link) => (
             <li key={link.href}>
               <Link className="block px-4 py-2 no-underline outline-none hover:no-underline" href={link.href}>
@@ -31,6 +48,22 @@ function Navbar() {
           ))}
         </ul>
       </div>
+
+      {open && (
+        <ul className="md:hidden mb-4 flex flex-col rounded-lg border border-[#1f223c] bg-[#11152c] py-2">
+          {links.map((link) => (
+            <li key={link.href}>
+              <Link
+                className="block px-5 py-3 text-sm text-white no-underline transition-colors hover:text-pink-500"
+                href={link.href}
+                onClick={() => setOpen(false)}
+              >
+                {link.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
     </nav>
   );
 }

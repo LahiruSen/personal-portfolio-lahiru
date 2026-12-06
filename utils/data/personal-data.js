@@ -1,6 +1,6 @@
 // Who you are. Used by the hero, about, contact sections and page metadata.
 export const personalData = {
-  name: "Lahiru Senevirathne",
+  name: "Lahiru (Liam) Senevirathne",
   shortName: "LAHIRU",
   designation: "Software Engineer",
   // Shown in the "Who I am?" section.
