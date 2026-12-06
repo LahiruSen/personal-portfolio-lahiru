@@ -7,6 +7,12 @@ Personal portfolio site for Lahiru (Liam) Senevirathne, live at https://lahiruse
 - Yarn 1 is pinned through `packageManager` in `package.json`. Don't switch package managers, and keep `yarn.lock` in sync.
 - `wrangler.jsonc` must point at the folder the build actually writes to.
 
+## Working in this repo
+
+- **Never commit automatically.** Make the changes, leave them uncommitted, and summarise what changed. The owner reviews and commits.
+- **Never push, merge or open pull requests** unless explicitly asked for that specific change.
+- You may create a branch when starting new work, but say so.
+
 ## When reviewing pull requests, check for
 
 1. Anything that would break the production build or deploy: build errors, a wrong output folder in `wrangler.jsonc`, or lockfile drift.
