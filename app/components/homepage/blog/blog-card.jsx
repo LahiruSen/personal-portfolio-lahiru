@@ -11,7 +11,7 @@ const formatDate = (iso) => {
 
 function BlogCard({ blog, priority = false }) {
   return (
-    <div className="border border-[#1d293a] hover:border-[#464c6a] transition-all duration-500 bg-[#1b203e] rounded-lg relative group">
+    <div className="border border-[#34343b] hover:border-[#4a4a53] transition-all duration-500 bg-[#28282e] rounded-lg relative group">
       <Link target='_blank' href={blog.url}>
         <div className="h-44 lg:h-52 w-auto cursor-pointer overflow-hidden rounded-t-lg">
           <Image
@@ -26,13 +26,13 @@ function BlogCard({ blog, priority = false }) {
         </div>
       </Link>
       <div className="p-2 sm:p-3 flex flex-col">
-        <p className="text-[#16f2b3] text-sm">{formatDate(blog.date)} · Medium</p>
+        <p className="text-brand-light text-sm">{formatDate(blog.date)} · Medium</p>
         <Link target='_blank' href={blog.url}>
-          <p className='my-2 lg:my-3 cursor-pointer text-lg text-white sm:text-xl font-medium hover:text-violet-500'>
+          <p className='my-2 lg:my-3 cursor-pointer text-lg text-white sm:text-xl font-medium hover:text-brand-light'>
             {blog.title}
           </p>
         </Link>
-        <p className='text-sm lg:text-base text-[#d3d8e8] pb-3 lg:pb-6 line-clamp-3'>
+        <p className='text-sm lg:text-base text-neutral-300 pb-3 lg:pb-6 line-clamp-3'>
           {blog.description}
         </p>
       </div>

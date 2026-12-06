@@ -1,7 +1,14 @@
 @use "tailwindcss";
 
+/* Site accent colour (burnt orange). Change it here to restyle the whole site. */
+@theme {
+  --color-brand: #d9622b;        /* buttons, borders, lines */
+  --color-brand-light: #ef7d3f;  /* accent text on the dark background */
+  --color-brand-dark: #b9521f;   /* button hover */
+}
+
 :root {
-  --foreground-rgb: rgb(211, 216, 232);
+  --foreground-rgb: rgb(212, 212, 216);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -12,7 +19,7 @@
 
 body {
   color: rgb(var(--foreground-rgb));
-  background-color: #0d1224;
+  background-color: #18181c;
 }
 
 
